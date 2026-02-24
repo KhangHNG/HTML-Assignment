@@ -1,0 +1,63 @@
+*{
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    font-size:2rem;
+}
+header, footer{
+    background-color: lightgray;
+}
+footer{
+    padding: 10px;
+    margin-top:10px;
+    display: flex;
+    justify-content: center;
+}
+main{
+    margin-top: 20px;
+    border: 1px solid black;
+    padding: 10px 30px 30px 30px;
+}
+fieldset, h1{
+    margin: 30px;
+}
+fieldset>div{
+    padding: 10px;
+    font-size: 1.2rem;
+    color: #454343;
+}
+span{
+    margin-left: 20px;
+    font-size: 1rem;
+}
+button{
+    margin-left:30px;
+    margin-bottom:10px;
+}
+input[name="gender"]{
+    margin-left: 25px;
+}
+input[name="hobbies"]{
+    margin-left: 25px;
+}
+.error{
+    color: red;
+}
+.valid{
+    color: #1e7a1e;
+}
+@media screen and (max-width: 768px){
+    label {
+        margin-bottom: 5px;
+    }
+    input, textarea {
+        width: 100%;
+    }
+    button {
+        width: 100%;
+    }
+}
